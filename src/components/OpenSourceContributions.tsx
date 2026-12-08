@@ -37,7 +37,7 @@ type GitHubSearchResponse = {
 type FilterType = "merged" | "open" | "closed";
 
 const MAX_PRS_PER_FILTER = 300;
-const PR_CACHE_VERSION = "v3_300";
+const PR_CACHE_VERSION = "v4_300";
 
 const SEARCH_QUERIES: Record<FilterType, string> = {
   merged: "author:1vansh-5 type:pr is:merged",
@@ -316,7 +316,7 @@ export function OpenSourceContributions({ isFullPage = false }: { isFullPage?: b
             </div>
           ) : (
             <div className="flex justify-center py-4 text-center text-[13px] text-zinc-500">
-              No pull requests found. <span className="ml-1 text-zinc-400">(Add GITHUB_TOKEN in Vercel and redeploy)</span>
+              No public pull requests found for <span className="font-medium text-zinc-700 dark:text-zinc-300">1vansh-5</span>. <a className="ml-1 underline underline-offset-2 hover:text-zinc-900 dark:hover:text-zinc-200" href="https://github.com/1vansh-5" target="_blank" rel="noopener noreferrer">View GitHub profile</a>
             </div>
           )}
         </div>
