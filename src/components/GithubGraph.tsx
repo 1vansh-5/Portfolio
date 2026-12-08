@@ -53,7 +53,7 @@ export function GithubGraph() {
 
   useEffect(() => {
     const fetchContributions = async () => {
-      const cacheKey = "github_contributions";
+      const cacheKey = "github_contributions_v2_1vansh5";
       const cachedData = typeof window !== "undefined" ? localStorage.getItem(cacheKey) : null;
       
       if (cachedData) {
@@ -70,7 +70,7 @@ export function GithubGraph() {
 
       const query = `
         query {
-          user(login: "Ashutoshx7") {
+          user(login: "1vansh-5") {
             contributionsCollection {
               contributionCalendar {
                 totalContributions
@@ -222,7 +222,7 @@ export function GithubGraph() {
       </div>
 
       <p id="github-activity-summary" className="sr-only">
-        Calendar heatmap showing daily GitHub contribution counts for Ashutoshx7 over the last year. Scroll horizontally to inspect all weeks.
+        Calendar heatmap showing daily GitHub contribution counts for 1vansh-5 over the last year. Scroll horizontally to inspect all weeks.
       </p>
 
       {/* Graph content — sits directly on the page background */}
