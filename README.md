@@ -1,115 +1,45 @@
+# Vansh Mani Tiwari | Developer Portfolio
 
+Personal portfolio of **Vansh Mani Tiwari**, a B.Tech Computer Science and Engineering student at Sarala Birla University, expected to graduate in 2030.
 
-# Ashutoshx7 — Portfolio
+Interested in software development, AI-powered applications, agentic systems, backend engineering, cybersecurity, and open-source collaboration.
 
-A minimal, fast, and interactive developer portfolio built with **Next.js 16**, **React 19**, **Tailwind CSS v4**, and **TypeScript**.
+## Featured projects
 
-It showcases my work, experience, open-source contributions, skills, and writing — with a dark/light theme, smooth motion, and a command palette for quick navigation.
+- **SentinelOps SOC 2.0:** Python and FastAPI security operations prototype for synthetic attack generation, alert ingestion, incident investigation, evidence collection, and SQLite-backed assessment traces. Response recommendations remain simulation-only. [Repository](https://github.com/1vansh-5/SentinelOpsSOC-1)
+- **AgriVision AI:** Crop disease detection web application using HTML, CSS, JavaScript, FastAPI, PyTorch, Hugging Face Transformers, and Pillow. Reported experimental model accuracy: 50.4%; not a production-grade diagnostic claim. [Repository](https://github.com/1vansh-5/AgriVisionAi)
 
----
+## Education
 
-## Tech Stack
+- B.Tech, Computer Science and Engineering, Sarala Birla University (expected 2030)
+- Class XII, S P I College, Garhwa, 64.4% (2025)
+- Class X, Shanti Niwas High School, Garhwa, 88.6% (2023)
 
-- **Framework:** [Next.js](https://nextjs.org/) 16 (App Router)
-- **Library:** [React](https://react.dev/) 19
-- **Styling:** [Tailwind CSS](https://tailwindcss.com/) v4
-- **Language:** [TypeScript](https://www.typescriptlang.org/)
-- **Animation:** [Framer Motion](https://www.framer.com/motion/), [GSAP](https://greensock.com/gsap/)
-- **UI Components:** [shadcn/ui](https://ui.shadcn.com/) + [Radix UI](https://www.radix-ui.com/)
-- **Icons:** [Lucide React](https://lucide.dev/), [React Icons](https://react-icons.github.io/react-icons/)
-- **Deployment:** [Vercel](https://vercel.com/) with Analytics & Speed Insights
+## Achievements
 
----
+- Top 10% in the Mergers & Acquisitions Case Competition 2026, Finance and Economics Club, IIT Guwahati.
+- HackerRank Orchestrate, November 2026: rank 735 of 4,096 (top 18%).
+- Participant, QuizOff 2026 AI Quiz, organized by CampusCrew and hosted on Unstop.
 
-## Features
+## Skills
 
-- Responsive, grid-based layout with blueprint-style micro-details
-- Dark and light mode with system preference detection
-- Command palette (`Cmd/Ctrl + K`) for quick navigation
-- Interactive GitHub contribution graph
-- Project showcase with detail pages
-- Experience timeline
-- Open-source contributions section
-- Skills and technologies grid
-- Blog listing
-- Contact page
-- Sound-engineered micro-interactions
+Python, C, C++, JavaScript, Kotlin, HTML, CSS, FastAPI, REST APIs, SQLite, PostgreSQL, Git, GitHub, Uvicorn, PyTorch, Hugging Face Transformers, Vision Transformer inference, Pillow, local Ollama.
 
----
+## Open source
 
-## Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) 20 or later
-- npm / yarn / pnpm / bun
-
-### Install dependencies
-
-```bash
-npm install
-```
-
-### Run the development server
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-### Build for production
-
-```bash
-npm run build
-```
-
-### Start the production server
-
-```bash
-npm start
-```
-
-### Lint
-
-```bash
-npm run lint
-```
-
----
-
-## Project Structure
-
-```text
-Portfolio-v2-
-├── src/
-│   ├── app/                 # Next.js App Router pages
-│   ├── components/          # React components & UI primitives
-│   ├── data/                # Projects and blogs data
-│   ├── hooks/               # Custom React hooks
-│   └── lib/                 # Utility functions and sound engine
-├── public/                  # Static assets
-├── next.config.ts           # Next.js configuration
-├── tsconfig.json            # TypeScript configuration
-└── package.json
-```
-
----
-
-## Deployment
-
-This site is optimized for deployment on [Vercel](https://vercel.com/). Connect your GitHub repository to Vercel and deploy with zero configuration.
-
-For other platforms, use the static or Node.js output mode configured in `next.config.ts`.
-
----
+OSS member and open-source contributor. Interested in codebase exploration, debugging, code quality, documentation, and collaborative GitHub workflows.
 
 ## Connect
 
-- **GitHub:** [Ashutoshx7](https://github.com/Ashutoshx7)
-- **Twitter / X:** [@Ashutosh_7x7](https://x.com/Ashutosh_7x7)
-- **LinkedIn:** [Ashutosh Singh](https://www.linkedin.com/in/ashutosh-singh-855177329/)
+- [GitHub](https://github.com/1vansh-5)
+- [LinkedIn](https://www.linkedin.com/in/vansh-mani-tiwari)
+- Email: vanshmanitiwari3@gmail.com
 
----
+## Run locally
 
-Built with purpose, precision, and a little bit of chaos.
+```bash
+npm install
+npm run dev
+```
+
+Built with Next.js, React, TypeScript, and Tailwind CSS.
