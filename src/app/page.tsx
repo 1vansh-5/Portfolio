@@ -14,7 +14,6 @@ import SoftPillButton from "@/components/pixel-perfect/soft-pill-button";
 import { FlipCoverButton } from "@/components/pixel-perfect/flip-cover-button";
 import SocialHoverCard from "@/components/pixel-perfect/social-hover-card";
 import { BannerParticles } from "@/components/BannerParticles";
-import { PortfolioAssistant } from "@/components/PortfolioAssistant";
 import Image from "next/image";
 import { CircleDot } from "lucide-react";
 import { SiCplusplus, SiDiscord, SiGit, SiGithub, SiJavascript, SiLinux, SiPython } from "react-icons/si";
@@ -470,7 +469,6 @@ export default function Home() {
 
       </div>
 
-      <PortfolioAssistant />
     </div>
   );
 }
