@@ -37,7 +37,7 @@ export async function POST(request: Request) {
     if (!message) return NextResponse.json({ error: "Please enter a message." }, { status: 400 });
     if (message.length > 1200) return NextResponse.json({ error: "Please keep your message under 1,200 characters." }, { status: 413 });
     const history: ChatMessage[] = Array.isArray(body?.history)
-      ? body.history.filter((item: unknown): item is ChatMessage => !!item && typeof item === "object" && ((item as ChatMessage).role === "user" || (item as ChatMessage).role === "assistant") && typeof (item as ChatMessage).content === "string").slice(-8).map((item) => ({ role: item.role, content: item.content.slice(0, 1200) }))
+      ? body.history.filter((item: unknown): item is ChatMessage => !!item && typeof item === "object" && ((item as ChatMessage).role === "user" || (item as ChatMessage).role === "assistant") && typeof (item as ChatMessage).content === "string").slice(-8).map((item: ChatMessage) => ({ role: item.role, content: item.content.slice(0, 1200) }))
       : [];
     const reply = answerFromKnowledge(message);
     return NextResponse.json({ reply, mode: "knowledge", history_messages_received: history.length });
