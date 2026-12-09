@@ -9,6 +9,8 @@ const suggestions = [
   "Tell me about SentinelOps",
   "What technologies does Vansh use?",
   "What are his achievements?",
+  "Explain NetCoop AI and its hackathon project.",
+  "What was the IIT Bhubaneswar achievement?",
 ];
 
 const welcome: Message = {
@@ -75,7 +77,7 @@ export function PortfolioAssistant() {
       {open && (
         <section
           aria-label="Vansh portfolio chat assistant"
-          className="flex h-[min( min(680px,calc(100dvh-110px)),560px)] max-h-[min(680px,calc(100dvh-110px))] w-[min( calc(100vw-32px),390px)] flex-col overflow-hidden rounded-2xl border border-zinc-200/80 bg-white/95 shadow-[0_24px_90px_rgba(0,0,0,0.22)] backdrop-blur-xl dark:border-white/10 dark:bg-[#09090b]/95"
+          className="flex h-[min(560px,calc(100dvh-110px))] max-h-[min(560px,calc(100dvh-110px))] w-[min(390px,calc(100vw-32px))] flex-col overflow-hidden rounded-2xl border border-zinc-200/80 bg-white/95 shadow-[0_24px_90px_rgba(0,0,0,0.22)] backdrop-blur-xl dark:border-white/10 dark:bg-[#09090b]/95"
         >
           <div className="relative flex items-center justify-between border-b border-zinc-200/80 px-4 py-3.5 dark:border-white/10">
             <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-cyan-400 via-violet-500 to-fuchsia-500" />
@@ -86,7 +88,7 @@ export function PortfolioAssistant() {
               <div>
                 <p className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">Vansh's AI Assistant</p>
                 <p className="flex items-center gap-1.5 text-[11px] text-zinc-500 dark:text-zinc-400">
-                  <span className="size-1.5 rounded-full bg-emerald-500" /> Portfolio guide
+                  <span className="size-1.5 rounded-full bg-emerald-500" /> Built-in portfolio knowledge
                 </p>
               </div>
             </div>
@@ -140,7 +142,7 @@ export function PortfolioAssistant() {
                 <Send className="size-4" />
               </button>
             </div>
-            <p className="mt-2 text-center text-[10px] text-zinc-400">Answers are based on information published in this portfolio.</p>
+            <p className="mt-2 text-center text-[10px] text-zinc-400">Answers use the portfolio’s built-in knowledge. No external AI API is required.</p>
           </form>
         </section>
       )}
