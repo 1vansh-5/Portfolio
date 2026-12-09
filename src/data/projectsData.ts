@@ -96,7 +96,7 @@ export const projectsData: Project[] = [
     github: "https://github.com/1vansh-5/AgriVisionAi",
     live: "",
     hasPin: false,
-  },,
+  },
   {
     slug: "netcoop-ai",
     title: "NetCoop AI",
