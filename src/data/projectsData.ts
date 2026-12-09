@@ -96,5 +96,18 @@ export const projectsData: Project[] = [
     github: "https://github.com/1vansh-5/AgriVisionAi",
     live: "",
     hasPin: false,
+  },,
+  {
+    slug: "netcoop-ai",
+    title: "NetCoop AI",
+    imageTitle: "Agentic Network Fault Diagnosis",
+    src: "/project-placeholder.svg",
+    lightModeSrc: "/project-placeholder.svg",
+    video: "",
+    description: "A multi-agent network fault-diagnosis system presented at the IIT Bhubaneswar Agentic AI Hackathon finals. Specialist agents analyze performance, infrastructure, and connectivity telemetry, then correlate evidence to rank possible root causes and recommend next steps. Includes MCP diagnostic tools, a browser dashboard, and optional Groq/Gemini integrations. Uses simulated telemetry and human-reviewed recommendations; it does not monitor real network equipment or execute repairs.",
+    tech: ["python", "fastapi", { label: "Multi-Agent Systems" }, { label: "Agentic AI" }, { label: "MCP" }, { label: "Network Diagnostics" }, { label: "Groq" }, { label: "Gemini" }],
+    github: "https://github.com/1vansh-5/NetCoop-AI",
+    live: "https://netcoop-ai-35th.onrender.com/netcoop.html",
+    hasPin: true,
   },
 ];
