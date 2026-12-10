@@ -19,7 +19,7 @@ type TimelineItem = {
 };
 
 // Begin at the first role so the durations use the full chart width.
-const timelineItems: TimelineItem[
+const timelineItems: TimelineItem[] = [
   {
     label: "Open-Source Basics",
     shortLabel: "Open source",
