@@ -4,7 +4,8 @@ import React, { useEffect, useRef } from "react";
 import { useTheme } from "next-themes";
 import { useRouter } from "next/navigation";
 
-const SLANG_NORMAL = ["THWIP!", "WEB-ZIP!", "SNAP!", "SWING!", "POW!", "WHOOSH!", "SPIDEY-SENSE!"];
+const SLANG_NORMAL = ["THWIP!", "WEB-ZIP!", "SNAP!", "SWING!",l.style
+                      "POW!", "WHOOSH!", "SPIDEY-SENSE!"];
 const SLANG_DARK = ["THWIP!", "VENOM!", "SLASH!", "SHRIEK!", "TENDRIL!", "SYMBIOTE!", "CRASH!"];
 
 export default function SpidermanOverlay() {
@@ -69,7 +70,7 @@ export default function SpidermanOverlay() {
       el.className = "spidey-slang-pop";
       el.textContent = pool[Math.floor(Math.random() * pool.length)];
       el.style.setProperty("--rot", `${(Math.random() * 24 - 12).toFixed(1)}deg`);
-      el.style.left = `${Math.max(60, Math.min(window.innerWidth - 60, x + (Math.random() * 36 - 18)))}px`;
+      el.style.left = `${Math.max(90, Math.min(window.innerWidth - 90, x + (Math.random() * 36 - 18)))}px`;
       el.style.top = `${Math.max(40, Math.min(window.innerHeight - 40, y - 24))}px`;
 
       if (isDark) {
