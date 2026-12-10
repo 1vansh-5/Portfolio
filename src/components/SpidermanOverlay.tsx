@@ -4,9 +4,9 @@ import React, { useEffect, useRef } from "react";
 import { useTheme } from "next-themes";
 import { useRouter } from "next/navigation";
 
-const SLANG_NORMAL = ["THWIP!", "WEB-ZIP!", "SNAP!", "SWING!",l.style
-                      "POW!", "WHOOSH!", "SPIDEY-SENSE!"];
-const SLANG_DARK = ["THWIP!", "VENOM!", "SLASH!", "SHRIEK!", "TENDRIL!", "SYMBIOTE!", "CRASH!"];
+const SLANG_NORMAL = ["THWIP!", "WEB-ZIP!", "SNAP!", "SWING!", "POW!", "WHOOSH!", "SPIDEY-SENSE!"];
+
+const SLANG_DARK = ["THWIP!", "VENOM!", "SLASH!", "SHRIEK!"
 
 export default function SpidermanOverlay() {
   const { resolvedTheme } = useTheme();
