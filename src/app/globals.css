@@ -200,3 +200,31 @@ body {
   white-space: nowrap;
   will-change: transform, opacity;
   animation: spideySlangBurst 0.8s cubic-bezier(0.22, 1, 0.36, 1
+  @keyframes spideySlangBurst {
+  0%   { opacity: 0; transform: translate(-50%, -50%) scale(0.35) rotate(var(--rot)); }
+  20%  { opacity: 1; transform: translate(-50%, -65%) scale(1.15) rotate(var(--rot)); }
+  50%  { opacity: 1; transform: translate(-50%, -90%) scale(1) rotate(var(--rot)); }
+  100% { opacity: 0; transform: translate(-50%, -145%) scale(0.85) rotate(var(--rot)); }
+}
+
+/* Spider-Man Banner Gradient & Crimson Dashed Wireframe Borders */
+[class*="border-dashed"] {
+  border-color: rgba(225, 29, 72, 0.36) !important;
+}
+
+.dark [class*="border-dashed"] {
+  border-color: rgba(255, 42, 95, 0.38) !important;
+}
+
+div:has(> img[src*="portfolio-banner"]) {
+  background: linear-gradient(135deg, #be123c 0%, #1e3a8a 100%) !important;
+}
+
+.dark div:has(> img[src*="portfolio-banner"]) {
+  background: linear-gradient(135deg, #020204 0%, #130412 55%, #030712 100%) !important;
+}
+
+img[src*="portfolio-banner"] {
+  opacity: 0.22 !important;
+  mix-blend-mode: overlay;
+}
