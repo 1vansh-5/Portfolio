@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 
 const SLANG_NORMAL = ["THWIP!", "WEB-ZIP!", "SNAP!", "SWING!", "POW!", "WHOOSH!", "SPIDEY-SENSE!"];
 
-const SLANG_DARK = ["THWIP!", "VENOM!", "SLASH!", "SHRIEK!"
+const SLANG_DARK = ["THWIP!", "VENOM!", "SLASH!", "SHRIEK!", "TENDRIL!", "SYMBIOTE!", "CRASH!"];
 
 export default function SpidermanOverlay() {
   const { resolvedTheme } = useTheme();
