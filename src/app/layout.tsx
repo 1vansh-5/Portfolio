@@ -20,7 +20,6 @@ const geistMono = Geist_Mono({
 const doto = Doto({
   variable: "--font-doto",
   subsets: ["latin"],
-  weight: ["400", "700", "900"],
   display: "swap",
 });
 
